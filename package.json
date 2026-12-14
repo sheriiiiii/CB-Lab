@@ -3,12 +3,17 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy": "hardhat ignition deploy ./ignition/modules/BahayNiThel.js --network localhost",
+    "demo": "hardhat run scripts/demo.js --network localhost",
+    "console": "hardhat console --network localhost"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "Bahay Ni Thel: token-powered eviction voting dApp (SE 4244 Mini-dApp)",
   "devDependencies": {
     "@nomicfoundation/hardhat-chai-matchers": "^2.1.2",
     "@nomicfoundation/hardhat-ethers": "^3.1.4",
